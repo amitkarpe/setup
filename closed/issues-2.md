@@ -12,13 +12,13 @@
 create new ec2 (ubuntu) instance using latest AMI in singapore region 
 200 GB volume 
 Instance type t3.xlarge
-VPC ID: vpc-035eb12babd9ca798 (stata-vpc) 
-Subnet ID: subnet-0d13ba2dcbb0f6d46 (stata-subnet-public2-ap-southeast-1b) 
+VPC ID: vpc-0123456789abcdef0 (stata-vpc) 
+Subnet ID: subnet-0123456789abcdef0 (stata-subnet-public2-ap-southeast-1b) 
 IAM Role: TerraformProductionAccessRole 
 Security groups
-sg-0276a736dda5e4a3f (default)
-sg-01d367382d6cfe56c (dev-dev-demo4)
-sg-02828916c4212e616 (imagebuilder)
+sg-0123456789abcdef0 (default)
+sg-0123456789abcdef0 (dev-dev-demo4)
+sg-0123456789abcdef0 (imagebuilder)
 Key pair assigned at launch: "amit"
 either use ami from command line or use latest by checking your self
 

@@ -11,14 +11,14 @@ alias tg="terragrunt"
 # alias gotoprod="export KUBECONFIG=~/.kube/finxflo-ap-prod"
 # alias gotocicd="export KUBECONFIG=~/.kube/cicd-cluster"
 # alias bedevops="aws-azure-login --no-prompt --profile devops; export AWS_PROFILE=devops; aws sts get-caller-identity"
-# export k3d=i-019c7831c28d7cee3
+# export k3d=i-0123456789abcdef0
 # alias startk3d="export AWS_REGION=ap-southeast-2; aws ec2 start-instances --instance-ids $k3d"
 # alias stopk3d="export AWS_REGION=ap-southeast-2; aws ec2 stop-instances --instance-ids $k3d"
-# export cd1=i-0acd1e20555ed09ce
+# export cd1=i-0123456789abcdef0
 # alias startcd1="export AWS_REGION=ap-southeast-1; aws ec2 start-instances --instance-ids $cd1"
 # alias stopcd1="export AWS_REGION=ap-southeast-1; aws ec2 stop-instances --instance-ids $cd1"
-# alias startsel='export AWS_REGION=ap-southeast-1; aws ec2 start-instances --instance-ids i-01caa251743c06593'
-# alias stopsel='export AWS_REGION=ap-southeast-1; aws ec2 stop-instances --instance-ids i-01caa251743c06593'
+# alias startsel='export AWS_REGION=ap-southeast-1; aws ec2 start-instances --instance-ids i-0123456789abcdef0'
+# alias stopsel='export AWS_REGION=ap-southeast-1; aws ec2 stop-instances --instance-ids i-0123456789abcdef0'
 # source <(kubectl completion zsh)
 # complete -F __start_kubectl k
 
